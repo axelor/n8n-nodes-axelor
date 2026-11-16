@@ -2,6 +2,8 @@
 
 This is an n8n community node package. It lets you use [Axelor](https://axelor.com) (Axelor Open Platform / Axelor Open Suite ERP) in your [n8n](https://n8n.io/) workflows.
 
+This package is verified by n8n and listed on the [n8n integrations page](https://n8n.io/integrations/axelor/). All three nodes (Axelor, Axelor Poll Trigger and Axelor Delete Trigger) install together from the nodes panel on n8n Cloud and self-hosted instances.
+
 It provides:
 
 - **Axelor**: an action node to create, read, search, update and delete records, work with the Document Management System (DMS), and call actions, business services or any Axelor REST endpoint.
@@ -29,7 +31,7 @@ Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes
 
 ### From the nodes panel (verified node)
 
-Once the node is verified by n8n, the instance owner can install it from the editor:
+The package is verified by n8n, so the instance owner can install it from the editor:
 
 1. Open the nodes panel and search for **Axelor**.
 2. Select the node and choose **Install**.
@@ -182,6 +184,7 @@ The model and field lists in the Axelor nodes are loaded from your Axelor instan
 
 ## Resources
 
+- [Axelor on the n8n integrations page](https://n8n.io/integrations/axelor/)
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 - [Axelor documentation](https://docs.axelor.com)
 - [Axelor REST web services](https://docs.axelor.com/adk/latest/dev-guide/web-services/index.html)
